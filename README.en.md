@@ -74,7 +74,7 @@ It does not listen to `keydown` itself: on Desktop, keystrokes go through the El
 
 ## Compatibility
 
-`engines.dsh` declares `>=0.2.1-rc.2 <0.3.0`; developed and verified against v0.2.1-rc.3.
+`engines.dsh` declares `>=0.2.1-rc.2 <0.4.0`; developed and verified against v0.3.0-alpha.1.
 
 ## License
 

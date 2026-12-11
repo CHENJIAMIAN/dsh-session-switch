@@ -74,7 +74,7 @@ plugin_manager remove_bundle --target dsh-session-switch
 
 ## 兼容性
 
-`engines.dsh` 声明为 `>=0.2.1-rc.2 <0.3.0`，开发和验证都基于 v0.2.1-rc.3。
+`engines.dsh` 声明为 `>=0.2.1-rc.2 <0.4.0`，开发和验证都基于 v0.3.0-alpha.1。
 
 ## License
 
